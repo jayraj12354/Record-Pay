@@ -31,7 +31,6 @@ animation:float 6s ease-in-out infinite;
 0%{
 transform:translateY(0px);
 }
-
 50%{
 transform:translateY(-5px);
 }
